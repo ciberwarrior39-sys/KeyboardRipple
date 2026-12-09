@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+.vs/
+# MSI's SDK DLL (not ours to redistribute) and the raw USB capture
+MysticLight_SDK_x64.dll
+*.pcapng
